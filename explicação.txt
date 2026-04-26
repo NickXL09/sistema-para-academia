@@ -1,0 +1,57 @@
+# 🏋️ Projeto Academia Máxima
+
+## 📌 Descrição
+Sistema web desenvolvido para gerenciamento de academia, permitindo controle de usuários, produtos, pedidos e matrículas.
+
+---
+
+## 🧠 Tecnologias utilizadas
+- PHP
+- MySQL
+- HTML / CSS / JavaScript
+- Arquitetura MVC
+- Programação Orientada a Objetos (POO)
+
+---
+
+## 🏗 Arquitetura
+O sistema foi desenvolvido seguindo o padrão MVC (Model-View-Controller), garantindo separação de responsabilidades e melhor organização do código.
+
+---
+
+## 💻 Funcionalidades
+- Cadastro de usuários
+- Cadastro de produtos
+- Gerenciamento de pedidos
+- Controle de matrículas
+- Dashboard administrativo
+
+---
+
+## 🗄 Banco de Dados
+O sistema utiliza banco relacional com as seguintes tabelas:
+
+- usuarios
+- produtos
+- categorias
+- pedidos
+- itens_pedido
+- matriculas
+
+Todas possuem:
+✔ Chave primária  
+✔ Relacionamentos com chave estrangeira  
+
+---
+
+## ▶ Como executar
+1. Importar o banco `.sql` no MySQL
+2. Configurar `conexao.php`
+3. Subir o projeto na Hostinger ou XAMPP
+4. Acessar via navegador
+
+---
+
+## 👨‍💻 Autor
+WESTON CARNELOS  
+Curso ADS
